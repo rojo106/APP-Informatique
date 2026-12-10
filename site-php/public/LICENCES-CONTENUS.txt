@@ -1,0 +1,36 @@
+RoueLibre — Licences et attributions des contenus
+Projet pédagogique APP Informatique (Groupe 4C — ISEP, 2026-2027)
+================================================================
+
+1. PHOTOGRAPHIES & VISUELS VÉHICULES
+------------------------------------
+- Photographie de couverture (rue parisienne) — Wikimedia Commons :
+  Rue Docteur Goujon - Paris XII (FR75) - 2021-06-04 - 2.jpg
+  Auteur : Chabe01 — Licence : CC BY-SA 4.0
+  Source : https://commons.wikimedia.org/wiki/File:Rue_Docteur_Goujon_-_Paris_XII_%28FR75%29_-_2021-06-04_-_2.jpg
+  Texte complet de la licence : https://creativecommons.org/licenses/by-sa/4.0/
+
+- Visuels des 8 modèles de la flotte (immatriculation française SIV — Paris 75) :
+  Visuels originaux créés pour le prototype pédagogique RoueLibre
+  (Renault Clio, Toyota Yaris, Volkswagen Golf, Renault Captur, Peugeot 3008,
+  Tesla Model 3, Mercedes-Benz Classe A, BMW Série 3).
+
+2. DONNÉES CARTOGRAPHIQUES
+--------------------------
+- Fonds de carte Plan IGN v2 et service de géocodage Géoplateforme :
+  © IGN (Institut national de l'information géographique et forestière)
+  https://www.ign.fr/ — Licence Ouverte / Open Licence 2.0 (Etalab)
+
+3. TYPOGRAPHIE
+--------------
+- Police Inter (Rasmus Andersson) — Google Fonts
+  Licence : SIL Open Font License (OFL) 1.1
+  https://fonts.google.com/specimen/Inter
+
+4. IDENTITÉ VISUELLE ROUELIBRE
+------------------------------
+- Logo RoueLibre, charte graphique et textes : création originale du
+  Groupe 4C (ISEP — APP Informatique 2026-2027) :
+  Valentin Duong, Samet Tunguc, Emirhan Kose, Paul Monicat,
+  Omid Golyani, Noam Andriatsiory et Théophile.
+  Tutrice : Yousra Chabchoub — Cliente : Zakia Kazi.
