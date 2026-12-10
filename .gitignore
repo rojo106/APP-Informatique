@@ -1,0 +1,6 @@
+__MACOSX/
+.DS_Store
+**/.DS_Store
+site-php/public/uploads/permis/*
+!site-php/public/uploads/permis/.htaccess
+site-php/public/uploads/trajets/*
